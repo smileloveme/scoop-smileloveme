@@ -5,7 +5,7 @@ Install and keep **[Nature21](https://smileloveme.net/nature21/)** (`v2.0.16`) a
 ## Quick Start
 
 ```powershell
-scoop bucket add smileloveme https://github.com/trungdungalpha/scoop-smileloveme
+scoop bucket add smileloveme https://github.com/smileloveme/scoop-smileloveme
 scoop install nature21
 scoop install saverplanet
 ```
